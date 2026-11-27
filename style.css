@@ -1,0 +1,15 @@
+:root { color-scheme: dark; }
+body {
+    margin: 0;
+    background: #0f1a22;
+    color: #d8dde2;
+    font: 18px/1.6 "Iowan Old Style", "Palatino", Georgia, serif;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+h1, h2 { font-family: "Copperplate", "Iowan Old Style", Georgia, serif; font-weight: normal; letter-spacing: 0.04em; }
+h1 { color: #f1e6d0; font-size: 2.2rem; margin-bottom: 0.2rem; }
+h2 { color: #e9c48f; font-size: 1.3rem; margin-top: 2.2rem; }
+.tagline { color: #9aa7b1; font-style: italic; margin-top: 0; }
+a { color: #8fd3c4; }
+.contact { font-size: 1.2rem; }
+footer { margin-top: 3rem; color: #7b8792; font-size: 0.9rem; }
